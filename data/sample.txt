@@ -1,0 +1,2 @@
+
+Retrieval-Augmented Generation (RAG) is a technique that improves LLM responses by retrieving relevant external documents and feeding them into the model as context.
